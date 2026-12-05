@@ -7,8 +7,8 @@ I use my software engineering experience across frontend, backend, mobile and in
 **[Pixel Kit](https://github.com/ivanglpz/pixel-kit)**
 The design editor your AI can use. Design screens in your browser, or connect your AI agent and let it build them on the same canvas.
 
-**[React Native keyboard safe area skill](https://github.com/ivanglpz/react-native-keyboard-safe-area-skill)**
-A skill for AI agents that handles the keyboard, scroll views and safe areas correctly in React Native components.
+**[Guardrails](https://github.com/ivanglpz/guardrails)**
+A CLI that lets an AI agent set up a strict environment in a project (rules, hooks and CI), so its code is checked automatically and it fixes its own mistakes.
 
 ## Find me
 
